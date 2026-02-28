@@ -25,4 +25,6 @@ int my_strlen(char const *str);
 char *my_strncpy(char *dest, char const *src, int n);
 void my_swap(int *a, int *b);
 int my_perror(char const *str);
+int flag_c_n(char *str);
+int flag_q_v(char *str);
 #endif /* MY */
