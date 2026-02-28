@@ -24,6 +24,7 @@ SRC 	= 	src/main.c \
 		lib/my_strlen.c \
 		lib/my_strncpy.c \
 		lib/my_swap.c \
+		lib/my_getnbr.c \
 		src/flag/flag.c
 
 OBJ = 	$(SRC:.c=.o)
