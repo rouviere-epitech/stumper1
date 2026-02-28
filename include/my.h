@@ -11,6 +11,9 @@
     #include <stdlib.h>
     #include <string.h>
     #include <unistd.h>
+    #include <fcntl.h>
+    #include <unistd.h>
+    #include <sys/stat.h>
 int my_isneg(int n);
 int my_put_nbr(int nb);
 int my_putchar(char c);
@@ -29,4 +32,6 @@ int my_getnbr(char const *str);
 int flag_c_n(char *str, int nb);
 int flag_q_v(char *str);
 int flag_c(char *str, int nb);
+char *open_file(char *str);
+int print_line(char const *str, int nb);
 #endif /* MY */
