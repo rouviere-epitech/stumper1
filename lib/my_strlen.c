@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2026
-** my_strlen
+** Head
 ** File description:
-** Returns the length of a string
+** Returns the length of a string.
 */
 int my_strlen(char const *str)
 {

@@ -1,8 +1,8 @@
 /*
-** EPITECH PROJECT, 2025
+** EPITECH PROJECT, 2026
 ** HEAD
 ** File description:
-** handle flags
+** Handle flags.
 */
 
 #include "my.h"

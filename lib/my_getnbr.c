@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2025
-** my_getnbr
+** Head
 ** File description:
-** get a number from a string
+** Get a number from a string.
 */
 
 #include <stdio.h>

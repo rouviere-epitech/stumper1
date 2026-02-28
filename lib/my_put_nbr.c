@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2026
-** my_put_nbr
+** Head
 ** File description:
-** Prints an integer to stdout
+** Prints an integer to stdout.
 */
 #include "my.h"
 

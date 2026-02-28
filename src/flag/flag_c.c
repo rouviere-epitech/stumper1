@@ -2,7 +2,7 @@
 ** EPITECH PROJECT, 2026
 ** Head
 ** File description:
-** print characters
+** Print characters.
 */
 
 #include "my.h"

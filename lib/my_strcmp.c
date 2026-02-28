@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2026
-** my_strcmp
+** Head
 ** File description:
-** Compares two strings
+** Compares two strings.
 */
 
 int my_strcmp(char *s1, char *s2)

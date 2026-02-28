@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2026
-** my_putstr
+** Head
 ** File description:
-** Prints a string to stdout
+** Print according to number line.
 */
 #include "my.h"
 

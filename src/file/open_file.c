@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2025
-** my_strlen
+** Head
 ** File description:
-** Task03 of day04
+** Open and read a file.
 */
 #include "my.h"
 
