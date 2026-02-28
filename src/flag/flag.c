@@ -39,13 +39,13 @@ static int handle_flag_q_v(char *str)
     return cmd_code;
 }
 
-int flag_c_n(char *str)
+int flag_c_n(char *str, int nb)
 {
     int code = handle_flag_c_n(str);
 
     switch (code) {
         case 1:
-            return flag_c(str);
+            return flag_c(str, nb);
         case 3:
             return flag_n(str);
         default:
