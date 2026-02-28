@@ -5,7 +5,7 @@
 ## Create a makefile
 ##
 
-NAME = main
+NAME = head
 
 CC	=	epiclang
 CFLAGS = -W -Wall -Wextra -Werror -Iinclude
