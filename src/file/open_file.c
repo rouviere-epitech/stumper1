@@ -22,18 +22,18 @@ static char *read_file(int fd, char *buffer, struct stat *sb, char *str)
 
 char *open_file(char *str)
 {
-    struct stat *sb = {0};
     int fd = open(str, O_RDONLY);
     char *buffer;
+    struct stat sb;
 
-    if (stat(str, sb) == -1) {
+    if (stat(str, &sb) == -1) {
         my_putstr("head: cannot open \'");
         my_putstr(str);
         my_putstr("\' for reading: No such file or directory\n");
         return NULL;
     }
-    buffer = malloc(sizeof(char) * sb->st_size);
+    buffer = malloc(sizeof(char) * sb.st_size);
     if (!buffer)
         return NULL;
-    return read_file(fd, buffer, sb, str);
+    return read_file(fd, buffer, &sb, str);
 }

@@ -6,16 +6,13 @@
 */
 #include "my.h"
 
-int main(int argc, char *argv[])
+static int main_loop(char *argv[], char *buffer, head_t *head)
 {
-    char *buffer = NULL;
-    int file_nb = 0;
-
-    if (!argc)
-        return 84;
-    for (int i = 1; argv[i]; i++)
+    for (int i = 1; argv[i]; i++) {
         if (argv[i][0] != '-')
-            file_nb++;
+            head->file_number++;
+        handle_flag(argv[i], argv[i + 1], head);
+    }
     for (int i = 1; argv[i]; i++) {
         if (argv[i][0] != '-')
             buffer = open_file(argv[i]);
@@ -24,6 +21,18 @@ int main(int argc, char *argv[])
         print_line(buffer, 10);
         free(buffer);
     }
-    my_put_nbr(file_nb);
+    return 0;
+}
+
+int main(int argc, char *argv[])
+{
+    char *buffer = NULL;
+    head_t head = {0};
+
+    head.display_mode = 0;
+    if (!argc)
+        return 84;
+    main_loop(argv, buffer, &head);
+    my_put_nbr(head.print_mode);
     return 0;
 }
